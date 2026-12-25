@@ -4,8 +4,8 @@
 // 
 // Room monitor system,  NodeMCU controlled over MQTT (node-red)
 //
- * The board selected in the IDE is lolin(WeMos) D1 Mini lite. Standard everything 
- * 
+// The board selected in the IDE is lolin(WeMos) D1 Mini lite. Standard everything 
+// 
 // 
 
 #include <ESP8266WiFi.h>
